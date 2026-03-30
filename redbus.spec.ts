@@ -1,7 +1,7 @@
 import {test,chromium, webkit, expect} from '@playwright/test'
 test('Login multiple context', async ()=>
 {
-    //chromium edge launch for redbus
+   
     
   const browser= await chromium.launch({channel:"msedge", headless:false});
   const context = await browser.newContext();
@@ -12,7 +12,7 @@ test('Login multiple context', async ()=>
   const url = page.url();
   console.log(url);
 
-  //webkit launch for flipkart
+  
   const browser1= await webkit.launch({headless:false});
   const context1 = await browser1.newContext();
   const page1 = await context1.newPage();
